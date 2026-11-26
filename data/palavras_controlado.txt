@@ -1,0 +1,12 @@
+casa
+casaco
+carro
+carreta
+cachorro
+cadeira
+computador
+computacao
+compra
+companhia
+algoritmo
+arvore

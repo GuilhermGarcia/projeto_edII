@@ -32,8 +32,15 @@ if errorlevel 1 set STATUS=1
 echo =========================================
 echo  EXECUTANDO data\testes.txt (java Dicionario)
 echo =========================================
-java -cp bin Dicionario data\testes.txt data\palavras.txt
+java -cp bin Dicionario data\testes.txt data\palavras_og.txt
 if errorlevel 1 set STATUS=1
+
+echo =========================================
+echo  EXECUTANDO TESTES CONTROLADOS
+echo =========================================
+java -cp bin Dicionario data\teste_controlado.txt data\palavras_controlado.txt
+if errorlevel 1 set STATUS=1
+
 
 echo =========================================
 if %STATUS%==0 (
@@ -42,4 +49,7 @@ if %STATUS%==0 (
     echo  HA TESTES FALHANDO
 )
 echo =========================================
+
+echo.
+pause
 exit /b %STATUS%

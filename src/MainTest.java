@@ -55,7 +55,7 @@ public class MainTest {
 
     private static Dicionario dicionarioPadrao() {
         Dicionario dic = new Dicionario();
-        dic.carregar("data/palavras.txt");
+        dic.carregar("data/palavras_og.txt");
         return dic;
     }
 

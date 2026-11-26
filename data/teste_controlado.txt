@@ -1,0 +1,24 @@
+# ==========================================
+# TESTE CONTROLADO DA BANCA - LAB 2 (ED II)
+# ==========================================
+
+# 1. Busca por prefixo inicial (todos com freq = 0)
+suggest comp -> [companhia, compra, computacao, computador]
+suggest ca -> [cachorro, cadeira, carreta, carro, casa, casaco]
+
+# 2. Registro de uso e invalidacao de cache
+use compra
+use compra
+use computador
+
+# 3. Ranking atualizado apos invalidacao do cache
+suggest comp -> [compra (2), computador (1), companhia (0), computacao (0)]
+
+# 4. Correcao ortografica (Levenshtein)
+correct computadro -> computador
+correct caza -> casa
+correct cadiera -> cadeira
+
+# 5. Casos de borda (palavra e prefixo inexistentes)
+search xyz -> false
+suggest xyz -> []
